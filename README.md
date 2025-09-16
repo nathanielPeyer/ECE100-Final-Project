@@ -8,8 +8,8 @@ The ESP32 hosts its own Wi-Fi access point, providing a web interface for toggli
 
 ## ✨ Features
 - **Wi-Fi Access Point**  
-  - SSID: `LBFRD Medic 354`  
-  - Password: `StudcomOps1`
+  - SSID: `LBFRD Medic 354`  - this is customizable
+  - Password: `StudcomOps1`  - this is customizable
 - **Web UI Controls**  
   - Floodlights (Front, Rear, Left, Right)  
   - Park light mode  
